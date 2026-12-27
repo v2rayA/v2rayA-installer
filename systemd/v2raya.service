@@ -1,6 +1,6 @@
 [Unit]
 Description=A web GUI client of Project V which supports VMess, VLESS, SS, SSR, Trojan, Tuic and Juicity protocols
-Documentation=https://v2raya.org
+Documentation=https://github.com/v2rayA/v2rayA
 After=network.target nss-lookup.target iptables.service ip6tables.service nftables.service
 Wants=network.target
 
